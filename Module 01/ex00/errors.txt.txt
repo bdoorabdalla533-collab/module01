@@ -1,0 +1,32 @@
+MISTAKE 1
+
+- What the AI says:
+The AI says that the Young Traveller Grant is available to all employees under the age of 35.
+
+- What the portal says (section §2):
+The grant is available to people under 30 who are undertaking an apprenticeship or vocational training.
+
+- How I found out:
+I checked section §2 of the Official Benefits Portal and compared its eligibility conditions with the AI's answer. I found that the age limit is under 30, and applicants must be in an apprenticeship or vocational training. Therefore, the AI's statement is incorrect.
+
+MISTAKE 2
+
+- What the AI says:
+The AI says that the Large Family Bonus is available to families with two dependent children.
+
+- What the portal says (section §3):
+The Large Family Bonus is available to families with at least three dependent children.
+
+- How I found out:
+I read section §3 of the Official Benefits Portal and compared the number of dependent children required with the AI's answer. The portal clearly requires at least three dependent children, not two.
+
+MISTAKE 3
+
+- What the AI says:
+The AI mentions a "Family Mobility" tax credit as an additional financial benefit.
+
+- What the portal says:
+The Official Benefits Portal states that no other benefit exists. The Family Mobility tax credit is not listed on the official portal.
+
+- How I found out:
+I checked the complete list of benefits on the Official Benefits Portal and looked for the "Family Mobility" tax credit. I could not find it. The portal also confirms that no other benefit exists, which shows that the AI invented this benefit.

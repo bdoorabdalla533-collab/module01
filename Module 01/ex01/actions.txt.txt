@@ -1,0 +1,17 @@
+| Action | Owner | Deadline |
+
+|--------|-------|----------|
+
+| Deliver prototypes | Production / Team | In 9 days |
+
+| Deliver globes | Supplier / Production | In 3 weeks |
+
+| Prepare packaging with the new logo | Sofia | [Insert Deadline from Thread] |
+
+| Approve packaging with the new logo | Helena | [Insert Deadline from Thread] |
+
+| Finalize matt brass renders | Sofia | [Insert Deadline from Thread] |
+
+| Deliver initial batch of 1,500 units for launch | Logistics / Production | Launch date |
+
+| Deliver remaining 300 units | Logistics / Production | 1 week post-launch |
